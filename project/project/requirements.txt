@@ -1,0 +1,6 @@
+crewai[tools]>=0.30.0
+pydantic>=2.0.0
+langchain_community
+litellm
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
